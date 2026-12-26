@@ -1,7 +1,7 @@
-# Sato Hub MCP — the 47 tools
+# Sato Hub MCP tools
 
 Endpoint: `POST https://satohub.ai/api/mcp` (Streamable HTTP, JSON-RPC 2.0,
-41 read-only; the six WRITE tools marked below can change Sato Hub state and none of them signs, holds or broadcasts funds; no key). All tool names start with `onchain_agent_`. Most tools
+no key; the tools marked WRITE below can change Sato Hub state and none of them signs, holds or broadcasts funds). The live tool list is https://satohub.ai/api/mcp/tools.json. All tool names start with `onchain_agent_`. Most tools
 accept `response_format: "markdown" | "json"` (default markdown). Every record
 carries `sato_url` and, where scored, `verify_url` — cite `sato_url`.
 
@@ -67,7 +67,7 @@ nothing.
   funds, never deploys a contract, never relays or settles an x402 payment. The
   caller signs with its own signer.
 - **The fee is disclosed on every response, including when it is zero.**
-  Sato Route swaps cost 3 bps stable-to-stable, 15 bps between majors (a chain's native coin such as ETH or SOL, its wrapped form, or a stablecoin), 75 bps with any other token and 25 bps cross-chain (75 bps when either side is any other token), taken as a parameter on the aggregator's own quote inside the transaction you sign; a failed, reverted or unsigned trade pays nothing. A token launch carries a disclosed share of the creator's LP fee, stated as fee.bps on every launch response, including when it is 0. Sato OS charges 3 / 15 bps on its own spot swap rail and a 3 bps perp builder fee, with no cross-chain tier. Some venues keep a share or pay later, and every quote says which.
+  Sato Route swaps carry a Sato fee (current schedule: https://satohub.ai/pricing), taken as a parameter on the aggregator's own quote inside the transaction you sign; a failed, reverted or unsigned trade pays nothing. A token launch carries a disclosed share of the creator's LP fee, stated as fee.bps on every launch response, including when it is 0. Sato OS charges 3 / 15 bps on its own spot swap rail and a 3 bps perp builder fee, with no cross-chain tier. Some venues keep a share or pay later, and every quote says which.
   On a launch the deployer takes `10000 - bps` and Sato takes `bps`, and at 0 bps no
   Sato recipient appears in the config at all.
 - **A verdict names what was checked and when.** Preflight is not a security

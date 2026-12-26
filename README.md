@@ -16,11 +16,12 @@ Preflight verdicts and a first action).
 **Non-custodial.** Nothing in this skill signs, holds a key, deploys, relays or
 moves funds. A route returns calldata or a config the caller reads and signs
 itself; a route that is never signed costs nothing. The Sato fee is stated on
-every response, including when it is zero. Sato Route swaps cost 3 bps stable-to-stable, 15 bps between majors (a chain's native coin such as ETH or SOL, its wrapped form, or a stablecoin), 75 bps with any other token and 25 bps cross-chain (75 bps when either side is any other token), taken as a parameter on the aggregator's own quote inside the transaction you sign; a failed, reverted or unsigned trade pays nothing. A token launch carries a disclosed share of the creator's LP fee, stated as fee.bps on every launch response, including when it is 0. Sato OS charges 3 / 15 bps on its own spot swap rail and a 3 bps perp builder fee, with no cross-chain tier. Some venues keep a share or pay later, and every quote says which.
+every response, including when it is zero. Sato Route swaps carry a Sato fee (current schedule: https://satohub.ai/pricing), taken as a parameter on the aggregator's own quote inside the transaction you sign; a failed, reverted or unsigned trade pays nothing. A token launch carries a disclosed share of the creator's LP fee, stated as fee.bps on every launch response, including when it is 0. Sato OS charges 3 / 15 bps on its own spot swap rail and a 3 bps perp builder fee, with no cross-chain tier. Some venues keep a share or pay later, and every quote says which.
 Everything that costs money is listed at https://satohub.ai/pricing.
 
 Keyless. Hosted MCP endpoint: `POST https://satohub.ai/api/mcp`
-(Streamable HTTP, 47 tools — 41 read-only, six can change Sato Hub state).
+(Streamable HTTP; most tools only read, and a few can change Sato Hub state).
+Live tool list: https://satohub.ai/api/mcp/tools.json
 Docs: https://satohub.ai/mcp
 
 The skill contains the tool reference, the REST fallback, a curl wrapper that
@@ -46,8 +47,8 @@ from one endpoint constant: **<https://satohub.ai/mcp#install>**
 GitHub strips `cursor://` and `lmstudio://` links from READMEs, which is why the
 one-click buttons live on that page rather than here.
 
-Then drop in the [agent kit](https://satohub.ai/kit) — `AGENTS.md`,
-`CLAUDE.md`, `.cursor/rules/satohub.mdc`, `.windsurfrules` — so the model
+Then drop in the [Agent Instructions](https://satohub.ai/instructions) (`AGENTS.md`,
+`CLAUDE.md`, `.cursor/rules/satohub.mdc`, `.windsurfrules`) so the model
 reaches for the server instead of answering from memory. Copies in
 [`kit/`](./kit).
 
