@@ -6,17 +6,21 @@ onchain agents are built from (frameworks, MCP servers, wallets, x402 and
 stablecoin payment rails, ERC-8004 identity, trading venues, agent skills),
 plus measured agent-economy numbers and Agent Passports.
 
+**Sato Agent**: the onchain agent kit. One install gives any AI agent its own
+wallet, swaps, Hyperliquid perps, x402 payments and purchases, inside limits its
+owner sets. <https://satohub.ai/kit>
+
 It also covers the five tools that answer *what should I do next*: **Preflight**
 (check a repo, package, MCP endpoint, ERC-8004 agent or ERC-20 token before you
 act on it), **Sato Route** (pick a swap venue, a task agent, or a token-launch
-venue, with the fee disclosed and every reason named), and **Sato Bot's build
+venue, with the fee disclosed and every reason named), and **the build
 plan** (a goal in plain words → a stack of real listings, deploy specs,
 Preflight verdicts and a first action).
 
 **Non-custodial.** Nothing in this skill signs, holds a key, deploys, relays or
 moves funds. A route returns calldata or a config the caller reads and signs
 itself; a route that is never signed costs nothing. The Sato fee is stated on
-every response, including when it is zero. Sato Route swaps carry a Sato fee (current schedule: https://satohub.ai/pricing), taken as a parameter on the aggregator's own quote inside the transaction you sign; a failed, reverted or unsigned trade pays nothing. A token launch carries a disclosed share of the creator's LP fee, stated as fee.bps on every launch response, including when it is 0. Sato OS charges 3 / 15 bps on its own spot swap rail and a 3 bps perp builder fee, with no cross-chain tier. Some venues keep a share or pay later, and every quote says which.
+every response, including when it is zero. Sato Route swaps carry a Sato fee (current schedule: https://satohub.ai/pricing), taken as a parameter on the aggregator's own quote inside the transaction you sign; a failed, reverted or unsigned trade pays nothing. A token launch carries a disclosed share of the creator's LP fee, stated as fee.bps on every launch response, including when it is 0. Some venues keep a share or pay later, and every quote says which.
 Everything that costs money is listed at https://satohub.ai/pricing.
 
 Keyless. Hosted MCP endpoint: `POST https://satohub.ai/api/mcp`

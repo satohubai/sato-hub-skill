@@ -85,7 +85,7 @@ The same pure engines the MCP tools call, over plain keyless `GET`. Read-only:
   https://satohub.ai/preflight
 - `/api/route/swap?chain=&token_in=&token_out=&amount=&slippage_bps=&taker=` —
   the chosen venue's quote and calldata, `sato_fee_bps` and `disclosure` stated
-  before anything is signed. Fee schedule: Sato Route swaps carry a Sato fee (current schedule: https://satohub.ai/pricing), taken as a parameter on the aggregator's own quote inside the transaction you sign; a failed, reverted or unsigned trade pays nothing. A token launch carries a disclosed share of the creator's LP fee, stated as fee.bps on every launch response, including when it is 0. Sato OS charges 3 / 15 bps on its own spot swap rail and a 3 bps perp builder fee, with no cross-chain tier. Some venues keep a share or pay later, and every quote says which.
+  before anything is signed. Fee schedule: Sato Route swaps carry a Sato fee (current schedule: https://satohub.ai/pricing), taken as a parameter on the aggregator's own quote inside the transaction you sign; a failed, reverted or unsigned trade pays nothing. A token launch carries a disclosed share of the creator's LP fee, stated as fee.bps on every launch response, including when it is 0. Some venues keep a share or pay later, and every quote says which.
 - `/api/token/resolve?input=<address|mint|link>&chain=base|solana` — what an
   address, a Solana mint or a link (DexScreener, GeckoTerminal, Birdeye,
   pump.fun, GMGN, Basescan, Solscan, Jupiter, Uniswap, Aerodrome, Zora, Clanker)
