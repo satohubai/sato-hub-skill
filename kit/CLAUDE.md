@@ -41,5 +41,6 @@ product is; it is not a safety, quality or returns grade.
 
 `onchain_agent_swap` is non-custodial by contract: it returns an unsigned object
 — a recommendation, or an unsigned transaction — and never holds a key, signs or
-broadcasts. Unknown refuses by default and every refusal names its rule. The
-method is at https://satohub.ai/docs/sato-swap
+broadcasts. By default an unknown is returned as a warning in `warnings`, not a
+refusal: read them before signing. A refusal names its rule. The method is at
+https://satohub.ai/docs/sato-swap

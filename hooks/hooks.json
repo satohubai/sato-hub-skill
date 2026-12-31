@@ -1,5 +1,5 @@
 {
-  "description": "Sato Check: before an install command runs, show what the package, MCP server or skill does with keys and money.",
+  "description": "Sato Check: before an install command runs, show what the package or MCP server does with keys and money.",
   "hooks": {
     "PreToolUse": [
       {

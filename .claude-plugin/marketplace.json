@@ -1,14 +1,22 @@
 {
   "name": "sato-hub-skill",
-  "owner": { "name": "Sato Hub", "url": "https://satohub.ai" },
-  "metadata": { "description": "Sato Hub — scored index of onchain-agent tooling, agent-economy numbers and Agent Passports." },
+  "owner": {
+    "name": "Sato Hub",
+    "url": "https://satohub.ai"
+  },
+  "metadata": {
+    "description": "Sato Hub: Sato Check before you install a crypto package or MCP server, plus the scored index of onchain-agent tooling."
+  },
   "plugins": [
     {
       "name": "sato-hub",
       "source": "./",
-      "description": "Query Sato Hub — the scored, daily-rebuilt index of onchain-agent tooling, agent-economy numbers and Agent Passports. Keyless: most tools only read, the few that can change Sato Hub state say so, and none signs or moves funds.",
-      "version": "1.2.4",
-      "author": { "name": "Sato Hub", "url": "https://satohub.ai" },
+      "description": "Sato Check before you install: see whether a crypto package or MCP server needs your private key, sends it off the machine or can move funds on its own, before it is installed. Plus the scored, daily-rebuilt index of onchain-agent tooling and agent-economy numbers. Keyless: none of its tools signs or moves funds.",
+      "version": "1.3.1",
+      "author": {
+        "name": "Sato Hub",
+        "url": "https://satohub.ai"
+      },
       "homepage": "https://satohub.ai/mcp",
       "license": "MIT",
       "category": "web3"

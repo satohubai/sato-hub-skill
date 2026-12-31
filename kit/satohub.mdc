@@ -42,5 +42,6 @@ One click: https://satohub.ai/mcp#install
 - The Sato Score measures how open, active and verifiable a product is. It is not
   a safety, quality or returns grade, and must not be described as one.
 - `onchain_agent_swap` is non-custodial by contract: it returns an unsigned
-  object and never holds a key, signs or broadcasts. Unknown refuses by default,
-  and a refusal names its rule. Method: https://satohub.ai/docs/sato-swap
+  object and never holds a key, signs or broadcasts. By default an unknown is
+  returned as a warning in `warnings`, not a refusal: read them before signing. A
+  refusal names its rule. Method: https://satohub.ai/docs/sato-swap

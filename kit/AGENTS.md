@@ -60,8 +60,8 @@ No key and no sign-up. What is free and what is paid: https://satohub.ai/pricing
 `onchain_agent_swap` is **non-custodial by contract**: it returns an UNSIGNED
 object — a recommendation, or an unsigned transaction — and never holds a key,
 signs, or broadcasts. Whatever you get back, a human or an agent with its own
-signer has to sign it. `unknown` refuses by default, and a refusal names the
-rule it fired.
+signer has to sign it. By default an unknown is returned as a warning in
+`warnings`, not a refusal: read them before signing. A refusal names its rule.
 
 **A refusal is an answer, not an error.** It arrives as a normal successful
 response with `tx: null` and a `withheld` object carrying the rule, the limit

@@ -1,13 +1,27 @@
 {
   "name": "sato-hub",
   "displayName": "Sato Hub",
-  "version": "1.2.4",
-  "description": "Query Sato Hub — the scored, daily-rebuilt index of onchain-agent tooling (frameworks, MCP servers, wallets, x402, ERC-8004, agent skills), agent-economy numbers and Agent Passports — plus Sato Check (an install hook that shows what a crypto package, MCP server or skill can do with your keys and money before it is installed), Preflight checks and Sato Route venue picks with the fee disclosed. Keyless and non-custodial: most tools only read, the few that can change Sato Hub state say so, and none signs or moves funds.",
-  "author": { "name": "Sato Hub", "url": "https://satohub.ai" },
+  "version": "1.3.1",
+  "description": "Sato Check before you install: when your coding agent is about to add a crypto package or MCP server, a hook sends satohub.ai only what the check reads from the install command. For an MCP add, only the transport word and the server's package (with its version) or URL (host and path words) are sent; the server name, env, headers and every other flag never are, and if the command is ambiguous only `claude mcp add` is sent. For a package install, the installer words, package names (with versions, repo paths and refs), flag and env names, a package URL's host and path words, and a plain word after an option the hook does not know are kept; every other word becomes <redacted> on the machine. It shows whether it needs your private key (normal for anything that signs transactions), whether the key is sent off the machine, and whether it can move funds on its own. Each reading names the version read, its date and how it was read: declared by the project, traced in the published code, or observed in a sandbox with planted test keys. It describes; it is not a safety rating. Also bundles the hosted Sato Hub MCP server: the scored, daily-rebuilt index of onchain-agent tooling (frameworks, MCP servers, wallets, x402, ERC-8004, agent skills), agent-economy numbers, Agent Passports, Preflight checks and Sato Route venue picks with the fee disclosed. Keyless and non-custodial, hook included: most tools only read, the few that can change Sato Hub state say so, and none signs or moves funds.",
+  "author": {
+    "name": "Sato Hub",
+    "url": "https://satohub.ai"
+  },
   "homepage": "https://satohub.ai/mcp",
   "repository": "https://github.com/satohubai/sato-hub-skill",
   "license": "MIT",
-  "keywords": ["onchain agents", "crypto agents", "mcp", "x402", "erc-8004", "wallets", "sato score", "agent economy", "web3"],
+  "keywords": [
+    "sato check",
+    "install check",
+    "mcp",
+    "onchain agents",
+    "crypto agents",
+    "private keys",
+    "x402",
+    "erc-8004",
+    "wallets",
+    "agent economy"
+  ],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json"
 }
